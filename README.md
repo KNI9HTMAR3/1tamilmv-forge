@@ -1,6 +1,14 @@
-# 1TamilMV Forge
+# <img src="assets/icon.png" alt="1TamilMV Forge Icon" width="50" height="50" style="vertical-align: middle; margin-bottom: 5px;" /> 1TamilMV Forge
+
+_Improve your movie browsing experience with a clean, responsive grid layout._
+
+## Overview
 
 **1TamilMV Forge** is a lightweight Chrome extension designed to improve the browsing experience on the 1TamilMV website. It transforms the standard movie listings into a clean, modern, and responsive **Grid View**, complete with high-quality movie posters fetched directly from sub-pages.
+
+<p align="center">
+  <img src="assets/preview.png" alt="1TamilMV Forge Preview" width="100%">
+</p>
 
 ## Features
 
