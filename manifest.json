@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "1TamilMV Forge",
+  "version": "1.0",
+  "description": "Transforms 1TamilMV movie listings into a clean, responsive grid view with lazy-loaded posters.",
+  "icons": {
+    "16": "assets/icon.png",
+    "32": "assets/icon.png",
+    "48": "assets/icon.png",
+    "128": "assets/icon.png"
+  },
+  "permissions": ["scripting"],
+  "host_permissions": ["https://www.1tamilmv.cymru/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.1tamilmv.cymru/*"],
+      "js": ["contentScript.js"]
+    }
+  ]
+}

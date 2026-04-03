@@ -1,0 +1,7 @@
+*.html
+
+.DS_Store
+Thumbs.db
+
+*.crx
+*.pem
